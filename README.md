@@ -28,6 +28,7 @@ I am a passionate **Data Analyst** dedicated to turning complex data into clear,
 * **Description:** A comprehensive multi-page dashboard analyzing global socio-economic indicators, macroeconomic metrics, health, and education across world regions[cite: 3, 4, 5].
 * **Key Insights:** Evaluated regional trade balances (Exports vs. Imports), inflation, GDP growth rates, and correlations between income and life expectancy[cite: 3, 4, 5].
 * **Tech Stack:** Power BI / Tableau, Advanced Data Visualization, Macroeconomic Analytics
+ https://github.com/user-attachments/assets/09e7c915-5948-43b6-b0a3-a95410010e17
 <img width="1166" height="662" alt="5" src="https://github.com/user-attachments/assets/af2a6d3c-3851-4020-bfa3-7e3f2f691c8f" />
 <img width="1161" height="661" alt="4" src="https://github.com/user-attachments/assets/66de5d16-56ee-4017-9095-c419472b2cb4" />
 <img width="1172" height="662" alt="6" src="https://github.com/user-attachments/assets/3307f770-3442-4c65-bf26-66046c8d7c49" />
@@ -40,7 +41,6 @@ I am a passionate **Data Analyst** dedicated to turning complex data into clear,
 
 ###
 
-https://github.com/user-attachments/assets/09e7c915-5948-43b6-b0a3-a95410010e17
 
 . 📊 Superstore Sales & Profit Analysis (Excel Dashboard)
 * **Description:** An end-to-end retail sales dashboard built from raw Excel datasets using Pivot Tables and Dynamic Visualizations[cite: 7, 8, 9].
