@@ -14,8 +14,10 @@ I am a passionate **Data Analyst** dedicated to turning complex data into clear,
 ---
 
 ## 🚀 Featured Projects
+## 1. Country Development & Economic Performance Dashboard (Power BI)
 
-### 1. 🛒 US Store - Sales Performance Dashboard
+
+### 2. 🛒 US Store - Sales Performance Dashboard
 * **Description:** An interactive e-commerce sales performance dashboard built to analyze retail revenue, profit margins, discount impacts, and regional distribution across the US (2016–2019)[cite: 2].
 * **Key Insights:** Tracked **$171.88K** YTD Net Sales and **$32.99K** Net Profit (19.20% Profit Margin) with regional and segment breakdowns[cite: 2].
 * **Tech Stack:** Power BI / Tableau, Data Modeling, DAX, Interactive Visualization
@@ -23,7 +25,7 @@ I am a passionate **Data Analyst** dedicated to turning complex data into clear,
 <img width="1367" height="666" alt="2" src="https://github.com/user-attachments/assets/d87aa816-7611-4d01-939a-0c4453ca8616" />
 <img width="1198" height="682" alt="1" src="https://github.com/user-attachments/assets/7bfd4d05-cef8-4f70-b1ef-b7fd799c7a68" />
   
-### 2. 🌍 Country Development & Economic Performance Analysis
+### 3. 🌍 Country Development & Economic Performance Analysis
 * **Description:** A comprehensive multi-page dashboard analyzing global socio-economic indicators, macroeconomic metrics, health, and education across world regions[cite: 3, 4, 5].
 * **Key Insights:** Evaluated regional trade balances (Exports vs. Imports), inflation, GDP growth rates, and correlations between income and life expectancy[cite: 3, 4, 5].
 * **Tech Stack:** Power BI / Tableau, Advanced Data Visualization, Macroeconomic Analytics
@@ -31,13 +33,17 @@ I am a passionate **Data Analyst** dedicated to turning complex data into clear,
 <img width="1161" height="661" alt="4" src="https://github.com/user-attachments/assets/66de5d16-56ee-4017-9095-c419472b2cb4" />
 <img width="1172" height="662" alt="6" src="https://github.com/user-attachments/assets/3307f770-3442-4c65-bf26-66046c8d7c49" />
 
-### 3. 🏦 Bank Loan Performance & Credit Risk Dashboard
+### 4. 🏦 Bank Loan Performance & Credit Risk Dashboard
 * **Description:** A financial analytics dashboard built to monitor loan portfolio metrics, payment performance, and credit default risks[cite: 6].
 * **Key Insights:** Evaluated **$435.76M** in funded capital, categorizing loans into Good Loans (**86.2%**) vs. Bad/Defaulted Loans (**13.8%**)[cite: 6].
 * **Tech Stack:** Power BI / Tableau, Financial Analytics, Risk Assessment, DAX
 <img width="1520" height="851" alt="7" src="https://github.com/user-attachments/assets/7e459368-4e11-43e2-ab3a-7b2dedf18c8c" />
 
-### 4. 📊 Superstore Sales & Profit Analysis (Excel Dashboard)
+### 5
+
+https://github.com/user-attachments/assets/09e7c915-5948-43b6-b0a3-a95410010e17
+
+. 📊 Superstore Sales & Profit Analysis (Excel Dashboard)
 * **Description:** An end-to-end retail sales dashboard built from raw Excel datasets using Pivot Tables and Dynamic Visualizations[cite: 7, 8, 9].
 * **Key Insights:** Analyzed **$2.11M** in total sales and **$263K** profit, uncovering peak sales trends (Q4) and top regional drivers[cite: 7].
 * **Tech Stack:** Microsoft Excel, Data Cleaning, Pivot Tables, Slicers, Data Modeling
