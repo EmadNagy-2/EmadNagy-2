@@ -4,9 +4,16 @@
 
 I turn raw data into clear dashboards and insights that support business decisions.
 
+## 🔎 What I Do
+- Clean and prepare data using Power Query and Excel
+- Build data models and write DAX measures
+- Design interactive Power BI dashboards
+- Turn findings into clear recommendations
+
 ## 🛠️ Skills
-- **Visualization:** Power BI
-- **Data Analysis:** Excel, DAX, Power Query
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
 
 ## 📊 Featured Projects
 | Project | Tools | Description |
