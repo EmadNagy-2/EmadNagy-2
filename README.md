@@ -22,6 +22,6 @@ I turn raw data into clear dashboards and insights that support business decisio
 | Country Data Comparison | Power BI | Dashboards comparing country indicators |
 
 ## 📫 Contact
-- LinkedIn: [Emad Nagy]([linkedin.com/in/emad-nagy-08361716a](https://www.linkedin.com/in/emad-nagy-08361716a/))
+- LinkedIn: [Emad Nagy](https://www.linkedin.com/in/emad-nagy-08361716a/)
 - WhatsApp: [Message me](https://wa.me/201227093887)
 - E-MAIL: emadnagy1@outlook.com
