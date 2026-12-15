@@ -20,7 +20,8 @@ I turn raw data into clear dashboards and insights that support business decisio
 |---|---|---|
 | [Employee Attrition & Performance Analysis](https://github.com/EmadNagy-2/Employee-Attrition-Performance-Analysis) | Power BI, DAX | HR dashboard for 1,470 employees: attrition, performance, satisfaction and salary |
 | [US Store Sales Performance Dashboard](https://github.com/EmadNagy-2/US-Store-Sales-Dashboard) | Power BI, DAX | Power BI dashboard analyzing sales performance and profit margins |
-| [Country Development & Economic Performance Analysis](https://github.com/EmadNagy-2/country-development-economic-analysis-powerbi) | Power BI, DAX |
+| [Country Development & Economic Performance Analysis](https://github.com/EmadNagy-2/country-development-economic-analysis-powerbi) | Power BI, DAX | An interactive Power BI dashboard that compares 237 countries on GDP, population, health, internet access and trade. It helps to see how income, health and growth differ between world regions. |
+
 ## 📫 Contact
 - LinkedIn: [Emad Nagy](https://www.linkedin.com/in/emad-nagy-08361716a/)
 - WhatsApp: [Message me](https://wa.me/201227093887)
