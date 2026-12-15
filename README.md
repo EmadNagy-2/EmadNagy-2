@@ -18,4 +18,4 @@ I turn raw data into clear dashboards and insights that support business decisio
 ## 📫 Contact
 - LinkedIn: linkedin.com/in/emad-nagy-08361716a
 - WhatsApp: [Message me](https://wa.me/201227093887)
-ضع لينكك هنا
+- E-MAIL: emadnagy1@outlook.com
