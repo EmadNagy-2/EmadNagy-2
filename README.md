@@ -19,8 +19,7 @@ I turn raw data into clear dashboards and insights that support business decisio
 | Project | Tools | Description |
 |---|---|---|
 | [Employee Attrition & Performance Analysis](https://github.com/EmadNagy-2/Employee-Attrition-Performance-Analysis) | Power BI, DAX | HR dashboard for 1,470 employees: attrition, performance, satisfaction and salary |
-| Country Data Comparison | Power BI | Dashboards comparing country indicators |
-
+| [US-Store-Sales-Dashboard] | (https://github.com/EmadNagy-2/US-Store-Sales-Dashboard)
 ## 📫 Contact
 - LinkedIn: [Emad Nagy](https://www.linkedin.com/in/emad-nagy-08361716a/)
 - WhatsApp: [Message me](https://wa.me/201227093887)
